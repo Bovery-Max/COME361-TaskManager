@@ -87,7 +87,9 @@ The final version is in the [`Final/`](Final/) folder:
 
 ### Current Status
 
-The project is complete. The final version has been tested on Windows; macOS and Linux have not been tested yet.
+The project is complete and has been successfully tested on both Windows and macOS. Core process management and system monitoring functionalities were verified during testing.
+
+Some operating system-specific features may behave differently depending on system permissions and platform limitations.
 
 ### Description
 A GUI-based system performance and process management tool written in Python using `PyQt6` and `psutil`.
