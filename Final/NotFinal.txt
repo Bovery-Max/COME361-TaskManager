@@ -31,4 +31,4 @@ Arka planda düzelttiklerim:
 
 Bilinen bir not: Windows'ta bir ölçüm yaklaşık 3 saniye sürüyor (alt bilgi satırında yazıyor). Arayüz bu sırada donmuyor, çünkü veri toplama ayrı bir thread'de çalışıyor. Ama yenileme aralığını 1 saniye seçsen bile veriler en fazla bu hızda güncelleniyor.
 
-Kodu Windows'ta denedim. macOS ve Linux'ta henüz denemedik; bir deneyen olursa hata çıktısını grupta paylaşsın.
+Projenin final sürümü Windows ve macOS üzerinde başarıyla test edildi. Temel process yönetimi ve sistem izleme özellikleri doğrulandı. İşletim sistemine özel bazı özellikler, sistem izinlerine ve platform sınırlamalarına bağlı olarak farklılık gösterebilir.
